@@ -1,0 +1,32 @@
+@host = http://localhost:3000
+
+GET {{host}}/gadgets
+
+POST {{host}}/gadgets
+Content-Type: application/json
+
+{
+  "title": "Pro Laptop 16",
+  "price": 52000
+}
+
+POST {{host}}/orders
+Content-Type: application/json
+
+{
+  "productId": "gadget-1",
+  "quantity": 2,
+  "customerEmail": "student@college.edu"
+}
+
+POST {{host}}/orders
+Content-Type: application/json
+
+{
+  "productId": "gadget-999",
+  "quantity": 1
+}
+
+GET {{host}}/orders
+
+GET {{host}}/scope-demo

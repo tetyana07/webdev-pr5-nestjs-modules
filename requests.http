@@ -1,7 +1,9 @@
 @host = http://localhost:3000
 
+### 1. Список товарів
 GET {{host}}/gadgets
 
+### 2. Створити новий товар
 POST {{host}}/gadgets
 Content-Type: application/json
 
@@ -10,6 +12,7 @@ Content-Type: application/json
   "price": 52000
 }
 
+### 3. Створити замовлення
 POST {{host}}/orders
 Content-Type: application/json
 
@@ -19,6 +22,7 @@ Content-Type: application/json
   "customerEmail": "student@college.edu"
 }
 
+### 4. Замовлення з неіснуючим товаром (очікується 404)
 POST {{host}}/orders
 Content-Type: application/json
 
@@ -27,6 +31,8 @@ Content-Type: application/json
   "quantity": 1
 }
 
+### 5. Список замовлень
 GET {{host}}/orders
 
+### 6. Scope.REQUEST
 GET {{host}}/scope-demo
